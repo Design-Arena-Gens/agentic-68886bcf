@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-white text-gray-900;
+}
+
+a {
+  @apply text-brand underline decoration-2 underline-offset-4;
+}
+
+.prose h2 {
+  @apply text-2xl font-semibold text-gray-900 mt-8 mb-3;
+}
+
+.prose p {
+  @apply leading-relaxed text-gray-700;
+}
+
+.prose ul {
+  @apply list-disc pl-6 space-y-2;
+}
